@@ -1,0 +1,51 @@
+{
+	"name": "@adam-elmi/arci",
+	"version": "1.2.0",
+	"description": "Build reusable ArcMoon icon components from installed SVG icon packages",
+	"keywords": [
+		"arcmoon",
+		"arcmoon-package",
+		"icons",
+		"lucide",
+		"svg"
+	],
+	"type": "module",
+	"main": "index.js",
+	"bin": {
+		"arci": "cli.js"
+	},
+	"arcmoon": {
+		"dir": "icons",
+		"category": "Icons"
+	},
+	"files": [
+		"cli.js",
+		"index.js",
+		"README.md",
+		"LICENSE.md",
+		"LICENSE-ARCI",
+		"icons"
+	],
+	"scripts": {
+		"test": "node --test \"tests/*.test.js\""
+	},
+	"dependencies": {
+		"saxes": "^6.0.0"
+	},
+	"engines": {
+		"node": ">=22.12"
+	},
+	"publishConfig": {
+		"access": "public"
+	},
+	"license": "SEE LICENSE IN LICENSE.md",
+	"homepage": "https://github.com/Adam-Elmi/ArcMoon-Tools/tree/master/arci#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Adam-Elmi/ArcMoon-Tools.git",
+		"directory": "arci"
+	},
+	"bugs": {
+		"url": "https://github.com/Adam-Elmi/ArcMoon-Tools/issues"
+	}
+}

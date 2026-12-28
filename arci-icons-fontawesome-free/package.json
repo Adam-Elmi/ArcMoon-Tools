@@ -1,0 +1,33 @@
+{
+	"name": "arci-icons-fontawesome-free",
+	"version": "1.1.1",
+	"description": "Prebuilt Font Awesome Free solid icon components for ArcMoon",
+	"keywords": [
+		"arcmoon",
+		"arcmoon-package",
+		"icons",
+		"font-awesome"
+	],
+	"type": "module",
+	"arcmoon": {
+		"dir": "icons",
+		"category": "Icons"
+	},
+	"files": [
+		"icons",
+		"LICENSE.txt",
+		"LICENSE.md",
+		"LICENSE-ARCI",
+		"README.md"
+	],
+	"license": "SEE LICENSE IN LICENSE.md",
+	"homepage": "https://github.com/Adam-Elmi/ArcMoon-Tools/tree/master/arci-icons-fontawesome-free#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Adam-Elmi/ArcMoon-Tools.git",
+		"directory": "arci-icons-fontawesome-free"
+	},
+	"bugs": {
+		"url": "https://github.com/Adam-Elmi/ArcMoon-Tools/issues"
+	}
+}

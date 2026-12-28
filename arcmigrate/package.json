@@ -1,0 +1,33 @@
+{
+	"name": "arcmigrate",
+	"version": "2.0.0",
+	"description": "Convert HTML projects to ArcMoon while preserving existing assets",
+	"type": "module",
+	"bin": {
+		"arcmigrate": "cli.js"
+	},
+	"files": [
+		"cli.js",
+		"index.js",
+		"README.md"
+	],
+	"dependencies": {
+		"parse5": "^8.0.1"
+	},
+	"engines": {
+		"node": ">=22.12"
+	},
+	"license": "MIT",
+	"homepage": "https://github.com/Adam-Elmi/ArcMoon-Tools/tree/master/arcmigrate#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Adam-Elmi/ArcMoon-Tools.git",
+		"directory": "arcmigrate"
+	},
+	"bugs": {
+		"url": "https://github.com/Adam-Elmi/ArcMoon-Tools/issues"
+	},
+	"scripts": {
+		"test": "node --test \"tests/*.test.js\""
+	}
+}
