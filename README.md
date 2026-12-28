@@ -23,7 +23,8 @@ npm run build     # builds dist/ for format and highlight
 
 To work on one package, go into its folder and run `npm test` there.
 
-`format` and `highlight` use the published `arcmoon` package (its lexer and parser).
+`format` and `highlight` use the published `arcmoon` package (its lexer and parser). When ArcMoon's syntax changes, raise the `arcmoon` version in both.
+
 ## License
 
 MIT © Adam Elmi. The icon packages keep the licenses of their icons (see each folder).
